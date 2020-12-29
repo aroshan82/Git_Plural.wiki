@@ -1,3 +1,3 @@
 * [home](home)
 * Quick starts
-   * [gettign started ](gettign started)
+   * [Gettign started page](gettign started)
